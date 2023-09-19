@@ -1,0 +1,1 @@
+![schema](https://i.ibb.co/g4fNzKC/scareBnB.png)
