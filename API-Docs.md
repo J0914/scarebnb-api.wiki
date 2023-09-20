@@ -261,7 +261,7 @@ Creates a new Booking.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /bookings
+  * URL: /bookings/:hauntId
   * Body: 
 
     ```json
