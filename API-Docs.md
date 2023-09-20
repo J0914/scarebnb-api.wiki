@@ -139,15 +139,15 @@ Edits an existing haunt.
   * Body: Returns updated haunt object including images and amenities eager loaded.
 
 * Error response: Couldn't edit this Haunt 
-  * Status Code: 409
+  * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "message": "Haunt couldn't be edited, please check your input",
-      "statusCode": 409
+      "message": "Haunt couldn't be found",
+      "statusCode": 404
     }
     ```
 
