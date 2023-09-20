@@ -1,3 +1,7 @@
+# Pre-Reqs
+
+All non-get requests require a valid XSRF token and _csrf token in the headers. You can not make requests to this API outside of the application. 
+
 # Haunts
 
 ## View all Haunts
