@@ -268,8 +268,6 @@ Creates a new Booking.
     {
       "hauntId": 345,
       "userId": 32,
-      "first_name": "Jane",
-      "email": "janedoe@gmail.com",
       "check_in": "09/18/2023",
       "check_out": "09/25/2023",
       "num_guests": 3,
