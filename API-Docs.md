@@ -198,7 +198,7 @@ Fetches a list of the current user's bookings.
 * Require proper authorization: Bookings must belong to the current user
 * Request
   * Method: GET
-  * URL: /bookings/:userId
+  * URL: /bookings
   * Body: none
 
 * Successful Response
@@ -215,7 +215,7 @@ Fetches a list of the current user's bookings.
 
     ```json
     {
-      "message": "Bookings for ${user.name} couldn't be found",
+      "message": "Bookings for user ${user.id} couldn't be found",
       "statusCode": 404
     }
     ```
@@ -228,7 +228,7 @@ Fetches a booking for the current user.
 * Require proper authorization: Booking must belong to the current user
 * Request
   * Method: GET
-  * URL: /bookings/:userId/:bookingId
+  * URL: /bookings/:bookingId
   * Body: none
 
 * Successful Response
@@ -245,7 +245,7 @@ Fetches a booking for the current user.
 
     ```json
     {
-      "message": "Booking couldn't be found",
+      "message": "Booking ${bookingId} couldn't be found",
       "statusCode": 404
     }
     ```
@@ -257,7 +257,7 @@ Creates a new Booking.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /bookings/:userId
+  * URL: /bookings
   * Body: 
 
     ```json
@@ -300,7 +300,7 @@ Deletes an existing Booking.
 * Require proper authorization: Booking must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /bookings/:userId
+  * URL: /bookings/:bookingId
   * Body: none
 
 * Successful Response
@@ -324,7 +324,7 @@ Deletes an existing Booking.
 
     ```json
     {
-      "message": "Booking couldn't be found",
+      "message": "Booking ${bookingId} couldn't be found",
       "statusCode": 404
     }
     ```
@@ -374,7 +374,6 @@ Creates a new Review.
     {
       "hauntId": 345,
       "userId": 32,
-      "first_name": "Jane",
       "body": "I was so scared the whole time. the ghosts stole my socks."
     }
     ```
@@ -385,7 +384,7 @@ Creates a new Review.
     * Content-Type: application/json
   * Body: Returns created review object
 
-* Error response: Couldn't create Booking
+* Error response: Couldn't create Review
   * Status Code: 409
   * Headers:
     * Content-Type: application/json
@@ -403,7 +402,7 @@ Creates a new Review.
 edits an existing Review.
 
 * Require Authentication: true
-* Require proper authorization: Reviews must belong to the current user
+* Require proper authorization: Review must belong to the current user
 * Request
   * Method: PUT
   * URL: /reviews/:reviewId
@@ -433,8 +432,8 @@ edits an existing Review.
 
     ```json
     {
-      "message": "Review couldn't be edited, please check your inputs",
-      "statusCode": 409
+      "message": "Review ${reviewId} couldn't be found",
+      "statusCode": 404
     }
     ```
 
@@ -470,7 +469,7 @@ Deletes an existing Review.
 
     ```json
     {
-      "message": "Review couldn't be found",
+      "message": "Review ${reviewId} couldn't be found",
       "statusCode": 404
     }
     ```
@@ -514,7 +513,7 @@ Creates a new Favorite.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /favorites/:userId
+  * URL: /favorites
   * Body: 
 
     ```json
@@ -538,7 +537,7 @@ Creates a new Favorite.
     ```
 
 * Error response: Couldn't create Favorite
-  * Status Code: 400
+  * Status Code: 409
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -546,7 +545,7 @@ Creates a new Favorite.
     ```json
     {
       "message": "Favorite couldn't be created, please check your inputs",
-      "statusCode": 400
+      "statusCode": 409
     }
     ```
 
@@ -582,7 +581,7 @@ Deletes an existing Favorite.
 
     ```json
     {
-      "message": "Favorite couldn't be found",
+      "message": "Favorite ${favoriteId} couldn't be found",
       "statusCode": 404
     }
     ```
