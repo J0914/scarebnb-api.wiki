@@ -183,7 +183,7 @@ Deletes an existing haunt.
 
     ```json
     {
-      "message": "Haunt couldn't be found",
+      "message": "Haunt ${hauntId} couldn't be found",
       "statusCode": 404
     }
     ```
