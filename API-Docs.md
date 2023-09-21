@@ -515,28 +515,14 @@ Creates a new Favorite.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /favorites
-  * Body: 
-
-    ```json
-    {
-      "userId": 32,
-      "hauntId": 3423,
-    }
-    ```
+  * URL: /favorites/:hauntId
+  * Body: none
 
 * Successful Response
   * Status Code: 201
   * Headers:
     * Content-Type: application/json
-  * Body: 
-
-    ```json
-    {
-      "message": "Successful",
-      "statusCode": 200 
-    }
-    ```
+  * Body: returns created favorite
 
 * Error response: Couldn't create Favorite
   * Status Code: 409
@@ -546,7 +532,7 @@ Creates a new Favorite.
 
     ```json
     {
-      "message": "Favorite couldn't be created, please check your inputs",
+      "message": "Favorite couldn't be created",
       "statusCode": 409
     }
     ```
