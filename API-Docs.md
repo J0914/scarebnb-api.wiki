@@ -11,7 +11,7 @@ Fetches all existing haunts.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /haunts
+  * URL: /api/haunts
   * Body: none
 
 * Successful Response
@@ -40,7 +40,7 @@ Fetches an existing haunt.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /haunts/:hauntId
+  * URL: /api/haunts/:hauntId
   * Body: none
 
 * Successful Response
@@ -69,7 +69,7 @@ Creates a new haunt.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /haunts
+  * URL: /api/haunts
   * Body: 
 
     ```json
@@ -115,7 +115,7 @@ Edits an existing haunt.
 * Require proper authorization: Haunt must belong to the current user
 * Request
   * Method: PUT
-  * URL: /haunts/:hauntId
+  * URL: /api/haunts/:hauntId
   * Body: 
 
     ```json
@@ -163,7 +163,7 @@ Deletes an existing haunt.
 * Require proper authorization: Haunt must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /haunts/:hauntId
+  * URL: /api/haunts/:hauntId
   * Body: none
 
 * Successful Response
@@ -202,7 +202,7 @@ Fetches a list of the current user's bookings.
 * Require proper authorization: Bookings must belong to the current user
 * Request
   * Method: GET
-  * URL: /bookings
+  * URL: /api/bookings
   * Body: none
 
 * Successful Response
@@ -232,7 +232,7 @@ Fetches a booking for the current user.
 * Require proper authorization: Booking must belong to the current user
 * Request
   * Method: GET
-  * URL: /bookings/:bookingId
+  * URL: /api/bookings/:bookingId
   * Body: none
 
 * Successful Response
@@ -261,7 +261,7 @@ Creates a new Booking.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /bookings/:hauntId
+  * URL: /api/bookings/:hauntId
   * Body: 
 
     ```json
@@ -302,7 +302,7 @@ Deletes an existing Booking.
 * Require proper authorization: Booking must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /bookings/:bookingId
+  * URL: /api/bookings/:bookingId
   * Body: none
 
 * Successful Response
@@ -340,7 +340,7 @@ Fetches a list of the selected Haunt's Reviews.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /reviews/:hauntId
+  * URL: /api/reviews/:hauntId
   * Body: none
 
 * Successful Response
@@ -369,7 +369,7 @@ Creates a new Review.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /reviews/:hauntId
+  * URL: /api/reviews/:hauntId
   * Body: 
 
     ```json
@@ -407,7 +407,7 @@ edits an existing Review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: PUT
-  * URL: /reviews/:reviewId
+  * URL: /api/reviews/:reviewId
   * Body: 
 
     ```json
@@ -447,7 +447,7 @@ Deletes an existing Review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /review/:reviewId
+  * URL: /api/review/:reviewId
   * Body: none
 
 * Successful Response
@@ -486,7 +486,7 @@ Fetches all existing favorites for current user.
 * Require proper authorization: favorite must belong to the current user
 * Request
   * Method: GET
-  * URL: /favorites/:userId
+  * URL: /api/favorites/:userId
   * Body: none
 
 * Successful Response
@@ -515,7 +515,7 @@ Creates a new Favorite.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /favorites/:hauntId
+  * URL: /api/favorites/:hauntId
   * Body: none
 
 * Successful Response
@@ -545,7 +545,7 @@ Deletes an existing Favorite.
 * Require proper authorization: Favorite must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /favorites/:favoriteId
+  * URL: /api/favorites/:favoriteId
   * Body: none
 
 * Successful Response
